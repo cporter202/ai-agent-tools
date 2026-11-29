@@ -325,6 +325,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Rewind](https://www.rewind.ai/)** - AI-powered search for everything you've seen
 * **[Superhuman](https://superhuman.com/)** - AI-powered email client
 * **[Motion](https://www.usemotion.com/)** - AI calendar and scheduling
+* **[Off Grid AI Pro](https://getoffgridai.co/pro/)** - On-device meeting notes, dictation and screen memory (paid, closed source)
 
 ### Research & Analysis
 
