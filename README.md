@@ -304,6 +304,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[MarketMuse](https://www.marketmuse.com/)** - AI content strategy platform
 * **[Persado](https://www.persado.com/)** - AI-powered marketing language
 * **[Phrasee](https://phrasee.co/)** - AI-powered subject line optimization
+* **[Pipeyield](https://pipeyield.com/)** - Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 
 ## 📞 AI Phone Call Agents
 
