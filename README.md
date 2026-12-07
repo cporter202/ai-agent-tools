@@ -265,6 +265,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Kaiber](https://kaiber.ai/)** - AI video generator
 * **[Pictory](https://pictory.ai/)** - AI video generator from text
 * **[InVideo AI](https://invideo.io/)** - AI-powered video creation
+* **[Kling AI](https://kling.ai/)** - AI video and image generation platform with official remote OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`) and open-source [Agent Skills](https://github.com/klingai-tech/skills)
 * **[Luma AI](https://lumalabs.ai/)** - AI video generation and editing
 * **[HeyGen](https://www.heygen.com/)** - AI video generation platform
 
