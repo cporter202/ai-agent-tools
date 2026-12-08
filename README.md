@@ -195,6 +195,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[ProWritingAid](https://prowritingaid.com/)** - Writing style and grammar checker
 * **[HyperWrite](https://www.hyperwrite.ai/)** - AI writing assistant
 * **[TextCortex](https://textcortex.com/)** - AI writing assistant for teams
+* **[EndSchool](https://endschool.today/)** - AI text humanizer with detection proof — shows Pangram and GPTZero scores before and after rewriting
 
 ### Summarization
 
