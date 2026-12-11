@@ -356,6 +356,8 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Zapier](https://zapier.com/)** - AI-powered automation
 * **[Make](https://www.make.com/)** - AI-powered automation platform
 * **[ChatGPT for Business](https://openai.com/enterprise/)** - Enterprise AI solutions
+* **[AgentPay](https://edgerail.pages.dev)** - Zero-fee, instant edge settlement, escrow, and spending-limit ledger for AI agents (REST API & MCP server).
+
 
 ## 👩‍🏫 Learning Resources
 
