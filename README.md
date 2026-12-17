@@ -287,6 +287,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Amper Music](https://www.ampermusic.com/)** - AI music composition tool
 * **[Boomy](https://boomy.com/)** - Create original songs in seconds
 * **[Mubert](https://mubert.com/)** - AI music generator
+* **[Name in Tune](https://nameintune.com/)** - Personalized English song gifts with lyrics review before paid recordings
 * **[Soundful](https://soundful.com/)** - AI music generator for content creators
 * **[LANDR](https://www.landr.com/)** - AI-powered music mastering
 * **[Splash](https://splashmusic.com/)** - AI music creation platform
