@@ -323,6 +323,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Fireflies.ai](https://fireflies.ai/)** - AI meeting transcription
 * **[Mem](https://mem.ai/)** - AI-powered note-taking
 * **[Rewind](https://www.rewind.ai/)** - AI-powered search for everything you've seen
+* **[ReMynd](https://remyndai.com/)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 * **[Superhuman](https://superhuman.com/)** - AI-powered email client
 * **[Motion](https://www.usemotion.com/)** - AI calendar and scheduling
 
