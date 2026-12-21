@@ -286,6 +286,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[AIVA](https://www.aiva.ai/)** - AI music composer
 * **[Amper Music](https://www.ampermusic.com/)** - AI music composition tool
 * **[Boomy](https://boomy.com/)** - Create original songs in seconds
+* **[Producer MCP](https://github.com/AceDataCloud/ProducerMCP)** - Generate tracks, extend a section, or split vocals from backing audio through a metered MCP service
 * **[Mubert](https://mubert.com/)** - AI music generator
 * **[Soundful](https://soundful.com/)** - AI music generator for content creators
 * **[LANDR](https://www.landr.com/)** - AI-powered music mastering
