@@ -357,6 +357,10 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[Make](https://www.make.com/)** - AI-powered automation platform
 * **[ChatGPT for Business](https://openai.com/enterprise/)** - Enterprise AI solutions
 
+### Security
+
+* **[ToolShield Audit](https://github.com/lazarus426666/toolshield-audit)** - Security scanner for MCP servers and AI agent configurations. [Web audit](https://app.toolshield-audit.workers.dev).
+
 ## 👩‍🏫 Learning Resources
 
 ### Prompt Engineering
