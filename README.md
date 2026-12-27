@@ -267,6 +267,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 * **[InVideo AI](https://invideo.io/)** - AI-powered video creation
 * **[Luma AI](https://lumalabs.ai/)** - AI video generation and editing
 * **[HeyGen](https://www.heygen.com/)** - AI video generation platform
+* **[LobbyClip](https://www.lobbyclip.com/)** - Turn two photos into short AI duo videos with pay-per-video MP4 downloads.
 
 ## 🎶 Generative AI Audio
 
